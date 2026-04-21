@@ -8,7 +8,6 @@ Current AI generative models exhibit remarkable capabilities in producing visual
 
 📊 Dataset Scale & Evaluation Protocol
 The benchmark is built upon a rigorous subjective evaluation protocol adhering to standard methodologies, yielding tens of thousands of human ratings to serve as a robust gold standard.
-![Uploading image.png…]()
 
 🤖 Models EvaluatedFaceFaith-Bench provides a comprehensive cross-examination of state-of-the-art open-source and proprietary architectures:Video Generation (T2V & I2V): SeeDance-Pro , Vidu Q1 , Sora , Wan 2.1 , CogVideoX , and Hailuo-02.Image Generation (T2I): Recraft-v3 , GPT-4o , HiDream-11-Dev , FLUX-dev , Stable Diffusion 3.5 Large , Stable Diffusion XL , CogView4-6B , and Stable Diffusion 1.5.
 
